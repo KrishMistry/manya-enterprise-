@@ -10,7 +10,9 @@ export const COMPANY_DETAILS = {
     { display: '+91 9998378352', raw: '+919998378352' },
     { display: '+91 8490818651', raw: '+918490818651' },
   ],
-  email: 'manyaenterprise2011@gamil.com',
+  email: 'manyaenterprise2011@gmail.com',
+  salesEmail: 'sales@manyaenterprise.in',
+  salesEmails: ['sales@manyaenterprise.in', 'manyaenterprise2011@gmail.com'],
   location: {
     village: 'AT & PO. Umaraya',
     taluka: 'Ta. Padra',

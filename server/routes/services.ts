@@ -15,7 +15,7 @@ router.get('/', (_req: Request, res: Response) => {
 // GET specific service by id
 router.get('/:id', (req: Request, res: Response) => {
   const { id } = req.params;
-  const service = SERVICES_DATA.find(s => s.id === id);
+  const service = SERVICES_DATA.find((s) => s.id === id);
 
   if (!service) {
     res.status(404).json({

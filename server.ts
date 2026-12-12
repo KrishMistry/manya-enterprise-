@@ -15,6 +15,10 @@ async function startServer() {
   app.use(express.json());
   app.use(express.urlencoded({ extended: true }));
 
+  // Serve uploaded/public media assets directly with byte-range streaming support
+  const publicPath = path.resolve(__dirname, 'public');
+  app.use(express.static(publicPath));
+
   // Mount backend API routes under /api
   app.use('/api', apiRouter);
 

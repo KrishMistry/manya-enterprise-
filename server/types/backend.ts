@@ -1,4 +1,4 @@
-import { ServiceType, InquiryFormData } from '../../src/types';
+import { InquiryFormData } from '../../src/types';
 
 export interface StoredInquiry extends InquiryFormData {
   id: string;
